@@ -1,0 +1,843 @@
+@charset "UTF-8";
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  font-family: "Goldman", sans-serif;
+}
+
+/* ====================================
+   共通
+   ==================================== */
+.section__title {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.5;
+  text-align: center;
+}
+@media screen and (min-width: 1025px) {
+  .section__title {
+    font-size: 32px;
+  }
+}
+
+/* ====================================
+   header ヘッダー
+   ==================================== */
+.header {
+  background-color: #fff;
+}
+.header__inner {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  height: 64px;
+}
+.header__logo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding-left: 15px;
+}
+.header__btns {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.header__contact {
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 64px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 11px;
+  background-color: #0081c6;
+}
+.header__menu-btn {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  color: #fff;
+  background-color: #333;
+  font-size: 10px;
+  font-weight: 400;
+  font-family: Noto Sans JP;
+}
+@media screen and (min-width: 1025px) {
+  .header__menu-btn {
+    display: none;
+  }
+}
+
+/* PCナビはスマホでは隠す */
+.header__nav {
+  display: none;
+}
+@media screen and (min-width: 1025px) {
+  .header__nav {
+    display: block;
+  }
+}
+
+/* ドロワーメニュー本体（見本の青いメニュー） */
+.drawer__nav {
+  position: fixed;
+  top: 80px;
+  right: -100%;
+  /* 最初は画面の外 */
+  width: 100%;
+  height: calc(100vh - 80px);
+  background-color: #0081c6;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+  z-index: 999;
+}
+
+.drawer__nav.is-open {
+  right: 0;
+}
+
+/* クラスがついたら表示 */
+/* --- PC用設定 (960px以上) --- */
+@media screen and (min-width: 1025px) {
+  .header__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+}
+/* ====================================
+   mv メインビジュアル
+   ==================================== */
+.mv {
+  background: linear-gradient(287.03deg, #02D1FF 0%, #007FC6 100%);
+  padding-top: 40px;
+  padding-bottom: 26px;
+  color: #fff;
+  text-align: center;
+}
+.mv__inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.mv__content {
+  padding-bottom: 44px;
+}
+.mv__sub-copy {
+  font-family: Noto Sans JP;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
+.mv__main-copy {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.8;
+  padding-top: 18px;
+}
+.mv__text {
+  font-family: Noto Sans JP;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.8;
+  text-align: center;
+  padding-top: 24px;
+}
+.mv__list {
+  padding-top: 16px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 4px;
+}
+.mv__item {
+  background-color: #fff;
+  color: #007FC6;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  border: 1px solid #007FC6;
+}
+.mv__label {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1;
+}
+.mv__number {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1;
+  padding-top: 18px;
+}
+.mv__number::after {
+  content: "*1";
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1;
+  color: #333333;
+}
+.mv__sub-text {
+  font-family: Noto Sans JP;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: left;
+  padding-top: 24px;
+}
+.mv {
+  /* ====================================
+   form 資料請求フォーム
+   ==================================== */
+}
+.mv .form-container {
+  padding: 8px;
+  background-color: #fff;
+  width: 100%;
+  max-width: 343px;
+  margin: 0 auto;
+  border-radius: 5px;
+  text-align: center;
+}
+.mv .form-container .form-title {
+  background-color: #007FC6;
+  color: #fff;
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1;
+  padding: 18px 20px;
+  border-radius: 5px;
+  margin-bottom: 25px;
+}
+.mv .form-container .form-inner {
+  padding: 0 10px 20px;
+}
+.mv .form-container .form-row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 9px;
+  margin-bottom: 15px;
+}
+.mv .form-container .form-row .form-group {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  margin-bottom: 0;
+  max-width: calc(50% - 4.5px);
+}
+.mv .form-container .form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+.mv .form-container .form-group label {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1;
+  color: #333333;
+}
+.mv .form-container .form-group label::after {
+  content: "*";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1;
+  color: #F90000;
+}
+.mv .form-container .form-group input {
+  width: 100%;
+  height: 48px;
+  padding: 0 15px;
+  border: 1px solid #707070;
+  background-color: #F5F8FA;
+  color: #AAAAAA;
+  border-radius: 4px;
+  font-family: Noto Sans JP;
+  font-size: 16px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+.mv .form-container .form-privacy {
+  font-family: Noto Sans JP;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #333;
+  padding-top: 24px;
+  text-align: left;
+}
+.mv .form-container .form-btn {
+  background-color: #007FC6;
+  color: #fff;
+  width: 246px;
+  height: 42px;
+  opacity: 1;
+  border-radius: 25px;
+  margin-top: 40px;
+}
+
+/* ====================================
+   works 広告
+   ==================================== */
+.works__inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 17px;
+}
+.works__title {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1;
+  text-align: center;
+  padding-top: 40px;
+  white-space: nowrap;
+}
+.works__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 8px;
+  padding-top: 30px;
+}
+.works__list img {
+  width: 280px;
+  height: auto;
+  display: block;
+}
+.works__logo-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 63px;
+}
+
+/* ====================================
+   about CareSendについて
+   ==================================== */
+.about__text {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.8;
+  text-align: center;
+  padding-top: 63px;
+}
+.about__inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 17px;
+}
+.about span {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.8;
+  text-align: center;
+  color: #007FC6;
+}
+
+/* ====================================
+   feature CareSendの特徴
+   ==================================== */
+.feature__inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 17px;
+}
+.feature__title {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+  color: #F47500;
+  padding-bottom: 19px;
+}
+.feature__list {
+  padding-top: 51px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 24px;
+}
+.feature__item {
+  border: 1px solid #007FC6;
+}
+.feature__logo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 100%;
+  padding: 14px 0 19px;
+}
+.feature__logo img {
+  max-width: 116px;
+  height: auto;
+}
+.feature__text {
+  font-family: Noto Sans JP;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #333;
+}
+
+/* ====================================
+   cta 行動喚起
+   ==================================== */
+.cta {
+  background-image: url(../img/background-4876988_1280\ 1.png);
+  text-align: center;
+  margin-top: 31px;
+  padding: 40px 0 56px;
+}
+.cta__inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 17px;
+}
+.cta__title {
+  font-family: Noto Sans JP;
+  font-weight: bold;
+  font-size: 24px;
+  line-height: 1.8;
+  text-align: center;
+  color: #fff;
+  padding-bottom: 39px;
+}
+.cta__btn {
+  width: 320px;
+  height: 52px;
+  opacity: 1;
+  border-radius: 25px;
+  background-color: #fff;
+  color: #007FC6;
+  padding: 16px 50px;
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* ====================================
+   case 導入事例
+   ==================================== */
+.case__inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 72px 0 17px;
+}
+.case__list {
+  padding-top: 57px;
+}
+.case__item {
+  width: 311px;
+  height: 471px;
+  opacity: 1;
+  border-top-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  -webkit-box-shadow: 0px 5px 8px 3px rgba(51, 51, 51, 0.2509803922);
+          box-shadow: 0px 5px 8px 3px rgba(51, 51, 51, 0.2509803922);
+  padding: 31px 10px 20px;
+}
+.case__title {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.8;
+}
+.case__title span {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #007FC6;
+}
+.case__text {
+  font-family: Noto Sans JP;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.8;
+  padding-top: 24px;
+}
+.case__logo {
+  padding-top: 46px;
+}
+
+/* ====================================
+   price 料金
+   ==================================== */
+.price {
+  background-color: #F9F9F9;
+}
+.price__inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 17px;
+}
+.price__list {
+  padding-top: 16px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 12px;
+}
+.price__item {
+  background-color: #fff;
+  color: #007FC6;
+  width: 112px;
+  height: 112px;
+  border-radius: 5px;
+  -webkit-box-shadow: 0px 4px 4px 0px rgba(51, 51, 51, 0.2509803922);
+          box-shadow: 0px 4px 4px 0px rgba(51, 51, 51, 0.2509803922);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.price__title {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1;
+  text-align: center;
+  color: #333333;
+}
+.price__number {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1;
+  text-align: center;
+  color: #007FC6;
+}
+.price__number span {
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1;
+  text-align: center;
+  color: #000000;
+}
+.price__text {
+  font-family: Noto Sans JP;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #333;
+  padding-top: 48px;
+}
+
+/* ====================================
+   faq よくある質問
+   ==================================== */
+.faq {
+  background-color: #F9F9F9;
+}
+.faq__inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 17px;
+}
+.faq__item {
+  background-color: #fff;
+  padding-top: 16px;
+}
+.faq__toggle {
+  display: none;
+}
+.faq__question {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1;
+  color: #333;
+}
+.faq__question::before {
+  content: "Q";
+  font-family: Goldman;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1;
+  background-color: #007FC6;
+  color: #fff;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  padding: 8px 10px;
+}
+.faq__question::before::after {
+  content: "";
+  border: 2px solid #333333;
+}
+.faq__answer {
+  font-family: Noto Sans JP;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #333;
+  padding: 10px;
+}
+
+/* ====================================
+   download 資料を 無料でダウンロード
+   ==================================== */
+.download {
+  background: linear-gradient(287.03deg, #02D1FF 0%, #007FC6 100%);
+  color: #fff;
+  padding-bottom: 46px;
+}
+.download__inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 17px;
+}
+.download__title {
+  font-family: Noto Sans JP;
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.5;
+  letter-spacing: 0%;
+  text-align: center;
+  padding-top: 72px;
+}
+.download__text {
+  font-family: Noto Sans JP;
+  font-family: Noto Sans JP;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: center;
+  padding-top: 23px;
+}
+.download {
+  /* ====================================
+   form 資料請求フォーム
+   ==================================== */
+}
+.download .form-container {
+  padding: 8px;
+  background-color: #fff;
+  width: 100%;
+  max-width: 343px;
+  margin: 0 auto;
+  border-radius: 5px;
+  text-align: center;
+}
+.download .form-container .form-title {
+  background-color: #007FC6;
+  color: #fff;
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1;
+  padding: 18px 20px;
+  border-radius: 5px;
+  margin-bottom: 25px;
+}
+.download .form-container .form-inner {
+  padding: 0 10px 20px;
+}
+.download .form-container .form-row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 9px;
+  margin-bottom: 15px;
+}
+.download .form-container .form-row .form-group {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  margin-bottom: 0;
+  max-width: calc(50% - 4.5px);
+}
+.download .form-container .form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+.download .form-container .form-group label {
+  font-family: Noto Sans JP;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1;
+  color: #333333;
+}
+.download .form-container .form-group label::after {
+  content: "*";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1;
+  color: #F90000;
+}
+.download .form-container .form-group input {
+  width: 100%;
+  height: 48px;
+  padding: 0 15px;
+  border: 1px solid #707070;
+  background-color: #F5F8FA;
+  color: #AAAAAA;
+  border-radius: 4px;
+  font-family: Noto Sans JP;
+  font-size: 16px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+.download .form-container .form-privacy {
+  font-family: Noto Sans JP;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #333;
+  padding-top: 24px;
+  text-align: left;
+}
+.download .form-container .form-btn {
+  background-color: #007FC6;
+  color: #fff;
+  width: 246px;
+  height: 42px;
+  opacity: 1;
+  border-radius: 25px;
+  margin-top: 40px;
+}
+
+/* ====================================
+ 　footer フッター
+   ==================================== */
+.footer {
+  background-color: #fff;
+  padding: 24px 0;
+}
+.footer__inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 17px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-align: center;
+  gap: 37px;
+}
+.footer__logo {
+  width: 227px;
+  height: auto;
+}
+.footer__logo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.footer__copyright {
+  text-align: center;
+  font-family: Goldman;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1;
+  color: #333333;
+}/*# sourceMappingURL=style.css.map */
